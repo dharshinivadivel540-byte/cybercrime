@@ -1,0 +1,21 @@
+.title{
+  color: rgb(255, 20, 20);
+  text-align: center;
+  border-style: dashed;
+  background-color: black;
+  border-radius:10px ;
+  border-width: 4px;
+}
+body{
+  background-color: rgba(0, 0, 0, 0.007);
+}
+button{
+  padding: 10px 20px;
+  margin: 5px;
+  cursor:pointer;
+}
+#images{
+  width:300px;
+  height:200px;
+  object-fit:cover;
+}
